@@ -6,7 +6,7 @@ Hi there, first of all, thank you for begin here.
 I'm Maby, currently 18;
 Born and living in Taiwan;
 
-Learning UI/UX design and Web/App develope.
+Learning UI/UX design and Web/App develop.
 
 I'm studying Commercial Design.
     
